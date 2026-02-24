@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaBozor | Global moda do'koni</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-crown"></i>
+                    Moda<span>Bozor</span>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#home" class="active">Asosiy</a></li>
+                        <li><a href="#categories">Kategoriyalar</a></li>
+                        <li><a href="#products">Mahsulotlar</a></li>
+                        <li><a href="#deals">Aksiyalar</a></li>
+                        <li><a href="#contact">Aloqa</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="action-btn search-toggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="action-btn">
+                        <i class="far fa-user"></i>
+                    </button>
+                    <button class="action-btn wishlist-btn">
+                        <i class="far fa-heart"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <button class="action-btn cart-btn" id="cartIcon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge" id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Search Bar -->
+            <div class="search-bar-container">
+                <div class="search-bar">
+                    <input type="text" placeholder="Qidirish... (masalan: ko'ylak, tufli, sumka)">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Yangi kolleksiya 2024</span>
+                    <h1>Zamonaviy uslubingizni <span>toping</span></h1>
+                    <p>Eng so'nggi trendlar va sifatli kiyimlar faqat ModaBozorda</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Hozir xarid qiling</a>
+                        <a href="#categories" class="btn btn-outline-light">Kolleksiyani ko'rish</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80')">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Chegirmalar 70% gacha</span>
+                    <h1>Yozgi savdo <span>boshlandi</span></h1>
+                    <p>Eng yaxshi brendlar va sifatli mahsulotlar chegirmada</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Sotib olish</a>
+                        <a href="#deals" class="btn btn-outline-light">Aksiyalarni ko'rish</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="slider-arrow prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-arrow next"><i class="fas fa-chevron-right"></i></button>
+        <div class="slider-dots"></div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Bepul yetkazib berish</h3>
+                        <p>100 000 so'm dan ortiq xaridlarda</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h3>30 kunlik qaytarish</h3>
+                        <p>Mahsulotni qaytarish imkoniyati</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Xavfsiz to'lov</h3>
+                        <p>SSL bilan himoyalangan to'lovlar</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="feature-text">
+                        <h3>24/7 Qo'llab-quvvatlash</h3>
+                        <p>Har doim onlayn yordam</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kategoriyalar</h2>
+                <p class="section-subtitle">Eng mashhur kategoriyalar</p>
+            </div>
+            
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924d800a22?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Erkaklar">
+                        <div class="category-overlay">
+                            <a href="#" class="category-link">Barchasini ko'rish</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>Erkaklar</h3>
+                        <p>1245 ta mahsulot</p>
+                    </div>
+                </div>
+                <div class="category-card large">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Ayollar">
+                        <div class="category-overlay">
+                            <a href="#" class="category-link">Barchasini ko'rish</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>Ayollar</h3>
+                        <p>2356 ta mahsulot</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Bolalar">
+                        <div class="category-overlay">
+                            <a href="#" class="category-link">Barchasini ko'rish</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>Bolalar</h3>
+                        <p>876 ta mahsulot</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Aksessuarlar">
+                        <div class="category-overlay">
+                            <a href="#" class="category-link">Barchasini ko'rish</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>Aksessuarlar</h3>
+                        <p>543 ta mahsulot</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1602810320073-1230c46d89d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Poyabzallar">
+                        <div class="category-overlay">
+                            <a href="#" class="category-link">Barchasini ko'rish</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3>Poyabzallar</h3>
+                        <p>932 ta mahsulot</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mashhur mahsulotlar</h2>
+                <p class="section-subtitle">Eng ko'p sotilgan mahsulotlar</p>
+            </div>
+            
+            <div class="filter-wrapper">
+                <div class="filter-bar">
+                    <div class="filter-options">
+                        <button class="filter-btn active" data-filter="all">Hammasi</button>
+                        <button class="filter-btn" data-filter="erkak">Erkaklar</button>
+                        <button class="filter-btn" data-filter="ayol">Ayollar</button>
+                        <button class="filter-btn" data-filter="bola">Bolalar</button>
+                        <button class="filter-btn" data-filter="yangi">Yangi kelganlar</button>
+                        <button class="filter-btn" data-filter="chegirma">Chegirmalar</button>
+                    </div>
+                    
+                    <div class="sort-wrapper">
+                        <select id="sortSelect" class="sort-select">
+                            <option value="default">Tavsiya etilgan</option>
+                            <option value="price-low">Narx: arzondan qimmatga</option>
+                            <option value="price-high">Narx: qimmatdan arzonga</option>
+                            <option value="name">Alfavit bo'yicha</option>
+                            <option value="rating">Reyting bo'yicha</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="active-filters" id="activeFilters"></div>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+            
+            <div class="load-more">
+                <button class="btn btn-outline" id="loadMoreBtn">Ko'proq yuklash</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals & Offers -->
+    <section class="deals" id="deals">
+        <div class="container">
+            <div class="deals-grid">
+                <div class="deal-card primary">
+                    <div class="deal-content">
+                        <span class="deal-tag">Chegirma 50%</span>
+                        <h3>Yozgi kolleksiya</h3>
+                        <p>Eng sara yozgi kiyimlar chegirmada</p>
+                        <a href="#" class="btn btn-light">Hoziroq xarid qiling</a>
+                    </div>
+                </div>
+                <div class="deal-card secondary">
+                    <div class="deal-content">
+                        <span class="deal-tag">Yangi</span>
+                        <h3>Premium to'plam</h3>
+                        <p>Elit brendlar maxsus to'plami</p>
+                        <a href="#" class="btn btn-light">Batafsil</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="brands">
+        <div class="container">
+            <div class="brands-slider">
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Adidas_Logo.svg/2560px-Adidas_Logo.svg.png" alt="Adidas">
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Nike_logo.svg/1200px-Nike_logo.svg.png" alt="Nike">
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Zara_Logo.svg/2560px-Zara_Logo.svg.png" alt="Zara">
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/H%26M_logo.svg/2560px-H%26M_logo.svg.png" alt="H&M">
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Puma_logo.svg/1280px-Puma_logo.svg.png" alt="Puma">
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Gucci_logo.svg/2560px-Gucci_logo.svg.png" alt="Gucci">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Yangiliklardan xabardor bo'ling</h2>
+                <p>Eng so'nggi aksiyalar va chegirmalar haqida birinchi bo'lib xabar oling</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email manzilingiz" required>
+                    <button type="submit" class="btn btn-primary">Obuna bo'lish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        Moda<span>Bozor</span>
+                    </div>
+                    <p>Eng yaxshi kiyimlar va aksessuarlar faqat ModaBozorda. Sifat va arzon narxlarni birga taklif etamiz.</p>
+                    <div class="payment-methods">
+                        <img src="https://cdn-icons-png.flaticon.com/512/196/196578.png" alt="Visa">
+                        <img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Mastercard">
+                        <img src="https://cdn-icons-png.flaticon.com/512/349/349221.png" alt="Payme">
+                        <img src="https://click.uz/static/images/click-logo.png" alt="Click">
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Kompaniya</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Biz haqimizda</a></li>
+                        <li><a href="#">Karyera</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Investorlar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Yordam</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Yetkazib berish</a></li>
+                        <li><a href="#">To'lov usullari</a></li>
+                        <li><a href="#">Buyurtma holati</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Maxfiylik siyosati</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Aloqa</h3>
+                    <ul class="footer-links contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Toshkent shahar, Amir Temur 108</li>
+                        <li><i class="fas fa-phone"></i> +998 78 123 45 67</li>
+                        <li><i class="fas fa-envelope"></i> support@modabozor.uz</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 ModaBozor. Barcha huquqlar himoyalangan.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Sayt xaritasi</a>
+                    <a href="#">Maxfiylik siyosati</a>
+                    <a href="#">Foydalanish shartlari</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Product Detail Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Mahsulot tafsilotlari</h2>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                    <div class="modal-thumbnails" id="modalThumbnails"></div>
+                </div>
+                <div class="modal-details">
+                    <div class="modal-category" id="modalCategory"></div>
+                    <h3 class="modal-title" id="modalTitle"></h3>
+                    
+                    <div class="modal-rating">
+                        <div class="stars" id="modalRating">4.5</div>
+                        <span class="reviews-count">(125 ta sharh)</span>
+                    </div>
+                    
+                    <div class="modal-price" id="modalPrice"></div>
+                    
+                    <p class="modal-description" id="modalDescription"></p>
+                    
+                    <div class="modal-variants">
+                        <div class="size-options">
+                            <div class="option-header">
+                                <span class="option-title">O'lcham</span>
+                                <a href="#" class="size-guide">O'lcham jadvali</a>
+                            </div>
+                            <div class="size-buttons" id="sizeButtons"></div>
+                        </div>
+                        
+                        <div class="color-options">
+                            <div class="option-title">Rang</div>
+                            <div class="color-buttons" id="colorButtons"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="quantity-selector">
+                        <div class="option-title">Miqdor</div>
+                        <div class="quantity-controls">
+                            <button class="quantity-btn" id="decreaseQty">-</button>
+                            <input type="number" class="quantity-input" id="quantityInput" value="1" min="1" max="10">
+                            <button class="quantity-btn" id="increaseQty">+</button>
+                        </div>
+                        <span class="stock-status" id="stockStatus">Mavjud</span>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button class="btn btn-outline wishlist-modal" id="wishlistModalBtn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="btn btn-primary btn-cart" id="addToCartModalBtn">
+                            <i class="fas fa-shopping-bag"></i> Savatga qo'shish
+                        </button>
+                    </div>
+                    
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-tag"></i>
+                            <span>SKU: MB-2024-001</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-box"></i>
+                            <span>Kategoriya: <a href="#" id="modalCategoryLink"></a></span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>1 yil garantiya</span>
+                        </div>
+                    </div>
+                    
+                    <div class="share-product">
+                        <span>Ulashish:</span>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Savat</h2>
+            <button class="close-modal" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Oraliq summa:</span>
+                <span id="cartSubtotal">0 so'm</span>
+            </div>
+            <div class="cart-shipping">
+                <span>Yetkazib berish:</span>
+                <span id="cartShipping">Bepul</span>
+            </div>
+            <div class="cart-total">
+                <span>Jami:</span>
+                <span id="cartTotalPrice">0 so'm</span>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+                Buyurtma berish <i class="fas fa-arrow-right"></i>
+            </button>
+            <button class="btn btn-outline continue-shopping" id="continueShopping">
+                Xaridni davom ettirish
+            </button>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+    <!-- Quick View Modal -->
+    <div class="modal quick-view-modal" id="quickViewModal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <div class="quick-view-content"></div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
