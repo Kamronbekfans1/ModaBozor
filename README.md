@@ -1,10 +1,5 @@
 ModaBozor - Global Onlayn Moda Do'koni
-<div align="center"> <img src="https://via.placeholder.com/800x400/2563eb/ffffff?text=ModaBozor+-+Global+Moda+Do'koni" alt="ModaBozor Banner" width="100%">
-https://api.netlify.com/api/v1/badges/your-badge/deploy-status
-https://img.shields.io/badge/License-MIT-yellow.svg
-https://img.shields.io/badge/PRs-welcome-brightgreen.svg
 
-</div>
 📋 Mundarija
 Loyiha haqida
 
